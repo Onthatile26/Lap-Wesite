@@ -1,0 +1,155 @@
+.footer {
+  background: #0f172a;
+  color: #fff;
+}
+
+/* MAIN CONTAINER (ALIGNED WITH HEADER) */
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 60px 80px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 40px;
+}
+
+/* LOGO */
+.footer-logo {
+  height: 50px;
+  margin-bottom: 15px;
+}
+
+/* TEXT */
+.footer-col p {
+  color: #cbd5f5;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* HEADINGS */
+.footer-col h4 {
+  margin-bottom: 15px;
+}
+
+/* LINKS */
+.footer-col span {
+  display: block;
+  margin-bottom: 10px;
+  color: #cbd5f5;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.footer-col span:hover {
+  color: #fff;
+}
+
+/* SOCIAL ICONS */
+.socials {
+  display: flex;
+  gap: 15px;
+  margin-top: 15px;
+}
+
+.socials svg {
+  color: #cbd5f5;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.socials svg:hover {
+  color: #fff;
+}
+
+/* CONTACT */
+.contact-item {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.contact-item svg {
+  margin-top: 5px;
+  color: #3b82f6;
+}
+
+.contact-item span {
+  font-size: 13px;
+  color: #94a3b8;
+}
+
+.contact-item p {
+  font-size: 14px;
+  color: #fff;
+}
+
+/* NEWSLETTER */
+.newsletter {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 0 80px;
+}
+
+.newsletter-content {
+  background: #1e293b;
+  border-radius: 12px;
+  padding: 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.newsletter-content h3 {
+  margin-bottom: 10px;
+}
+
+.newsletter-content p {
+  color: #cbd5f5;
+  font-size: 14px;
+}
+
+/* FORM */
+.newsletter-form {
+  display: flex;
+  gap: 10px;
+}
+
+.newsletter-form input {
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  width: 250px;
+}
+
+.newsletter-form button {
+  background: #2f5bea;
+  color: #fff;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* BOTTOM */
+.footer-bottom {
+  max-width: 1200px;
+  margin: auto;
+  padding: 20px 80px;
+  border-top: 1px solid #1e293b;
+  color: #94a3b8;
+  font-size: 14px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .footer-container {
+    grid-template-columns: 1fr;
+    padding: 40px;
+  }
+
+  .newsletter-content {
+    flex-direction: column;
+    gap: 20px;
+  }
+}

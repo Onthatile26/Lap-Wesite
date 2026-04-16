@@ -1,0 +1,128 @@
+/* SECTION */
+.about {
+  width: 100%;
+  padding: 100px 0;
+  background: #f9fafc;
+}
+
+/* CONTAINER */
+.about-container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 60px;
+
+  display: flex;
+  align-items: center;
+  gap: 60px;
+}
+
+/* IMAGE */
+.about-image {
+  flex: 1;
+  position: relative;
+}
+
+.about-image img {
+  width: 100%;
+  border-radius: 20px;
+}
+
+/* FLOATING EXPERIENCE */
+.experience {
+  position: absolute;
+  bottom: 20px;
+  right: -40px;
+
+  background: #fff;
+  padding: 25px;
+  border-radius: 50%;
+  width: 140px;
+  height: 140px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.experience h2 {
+  color: #f97316;
+  font-size: 28px;
+}
+
+.experience p {
+  font-size: 12px;
+  text-align: center;
+}
+
+/* TEXT */
+.about-text {
+  flex: 1;
+}
+
+/* TAG */
+.tag {
+  color: #f97316;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* TITLE */
+.about-text h2 {
+  font-size: 40px;
+  margin: 15px 0;
+  color: #111827;
+}
+
+/* PARAGRAPH */
+.about-text p {
+  color: #6b7280;
+  line-height: 1.6;
+  margin-bottom: 25px;
+}
+
+/* FEATURES */
+.about-features {
+  display: flex;
+  gap: 40px;
+}
+
+/* FEATURE */
+.feature {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* ICON */
+.icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+}
+
+.icon.orange {
+  background: #fff7ed;
+}
+
+.icon.blue {
+  background: #eef2ff;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .about-container {
+    flex-direction: column;
+    padding: 0 20px;
+  }
+
+  .about-text h2 {
+    font-size: 28px;
+  }
+
+  .experience {
+    right: 10px;
+  }
+}

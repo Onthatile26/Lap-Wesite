@@ -1,0 +1,65 @@
+/* SECTION */
+.brands {
+  width: 100%;
+  padding: 80px 0;
+  background: #f9fafc;
+  text-align: center;
+}
+
+/* CONTAINER */
+.brands-container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 0 20px;
+}
+
+/* TITLE */
+.brands-container h2 {
+  font-size: 32px;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 10px;
+}
+
+/* HIGHLIGHT */
+.brands-container h2 span {
+  color: #2f5bea;
+}
+
+/* TEXT */
+.brands-container p {
+  color: #6b7280;
+  font-size: 15px;
+  margin-bottom: 40px;
+}
+
+/* LOGOS ROW */
+.brands-logos {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+/* LOGOS */
+.brands-logos img {
+  height: 80px;
+  object-fit: contain;
+  opacity: 0.7;
+  transition: 0.3s;
+}
+
+/* HOVER EFFECT */
+.brands-logos img:hover {
+  opacity: 1;
+  transform: scale(1.1);
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .brands-logos {
+    justify-content: center;
+    gap: 25px;
+  }
+}

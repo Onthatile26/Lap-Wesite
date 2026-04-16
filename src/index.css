@@ -1,0 +1,95 @@
+/* RESET (removes all default spacing issues) */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* REMOVE DEFAULT BODY SPACE */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* HEADER BACKGROUND FULL WIDTH */
+.header {
+  width: 100%;
+  background: #f5f6f8;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+/* FULL WIDTH CONTAINER */
+.container {
+  width: 100%;
+  padding: 15px 150px; /* controls left/right spacing */
+  display: flex;
+  align-items: left;
+  justify-content: space-between;
+}
+
+.logo {
+  margin-right: 60px; 
+}
+
+/* LOGO */
+.logo img {
+  height: 45px;
+  object-fit: contain;
+}
+
+/* NAVIGATION */
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 35px;
+}
+
+/* NAV ITEMS */
+.nav span {
+  font-size: 16px;
+  color: #333;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+/* ACTIVE LINK */
+.nav .active {
+  color: #2f5bea;
+  font-weight: 600;
+}
+
+/* HOVER EFFECT */
+.nav span:hover {
+  color: #2f5bea;
+}
+
+/* DROPDOWN STYLE */
+.dropdown span {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+/* BUTTON */
+.cta button {
+  background: #2f5bea;
+  color: #fff;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 10px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+/* BUTTON HOVER */
+.cta button:hover {
+  background: #1d45c4;
+}
+
+/* RESPONSIVE (optional) */
+@media (max-width: 900px) {
+  .nav {
+    display: none;
+  }
+}

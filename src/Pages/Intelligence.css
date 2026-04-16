@@ -1,0 +1,343 @@
+/* ================= HERO ================= */
+.ai-hero {
+  position: relative;
+  height: 400px;
+
+  background: url("/images/intelligence.png") no-repeat center center/cover;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  text-align: center;
+  color: #fff;
+}
+
+/* OVERLAY */
+.ai-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(0, 40, 150, 0.8),
+    rgba(50, 80, 255, 0.7)
+  );
+}
+
+/* CONTENT */
+.ai-content {
+  position: relative;
+  max-width: 800px;
+  padding: 20px;
+}
+
+.ai-content h1 {
+  font-size: 48px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.ai-content p {
+  font-size: 16px;
+  line-height: 1.6;
+  opacity: 0.9;
+}
+
+/* ================= AI SOLUTIONS ================= */
+.ai-solutions {
+  text-align: center;
+  padding: 80px 20px;
+
+  /* background pattern */
+  
+}
+
+/* TAG */
+.tag {
+  display: inline-block;
+  background: #fde8d7;
+  color: #ff6a00;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 13px;
+  margin-bottom: 15px;
+}
+
+/* TITLE */
+.ai-solutions h2 {
+  font-size: 36px;
+  color: #1e3a8a;
+  margin-bottom: 10px;
+}
+
+/* SUBTITLE */
+.subtitle {
+  color: #555;
+  font-size: 16px;
+}
+
+/* ===== CARDS CONTAINER ===== */
+.ai-cards {
+  margin-top: 60px;
+
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* ===== CARD ===== */
+.ai-card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 30px;
+
+  text-align: left;
+
+  /* 🔥 SOFT SHADOW LIKE SCREENSHOT */
+  box-shadow: 0 10px 30px rgba(0,0,0,0.06);
+
+  transition: 0.3s ease;
+}
+
+/* HOVER */
+.ai-card:hover {
+  transform: translateY(-6px);
+}
+
+/* ===== ICON BOX ===== */
+.icon-box {
+  width: 55px;
+  height: 55px;
+
+  background: #eef3ff; /* 🔥 LIGHT BLUE */
+  border-radius: 12px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+/* ===== TITLE ===== */
+.ai-card h3 {
+  font-size: 20px;
+  font-weight: 600;
+  color: #111827;
+
+  margin-bottom: 12px;
+}
+
+/* ===== TEXT ===== */
+.ai-card p {
+  font-size: 15px;
+  color: #4b5563;
+
+  line-height: 1.6;
+  margin-bottom: 18px;
+}
+
+/* ===== LIST ===== */
+.ai-card ul {
+  list-style: none;
+  padding: 0;
+}
+
+/* LIST ITEM */
+.ai-card li {
+  font-size: 15px;
+  color: #374151;
+
+  margin-bottom: 10px;
+  padding-left: 20px;
+
+  position: relative;
+}
+
+/* 🔵 BULLET DOT (IMPORTANT FIX) */
+.ai-card li::before {
+  content: "";
+  width: 8px;
+  height: 8px;
+
+  background: #2f5bea;
+  border-radius: 50%;
+
+  position: absolute;
+  left: 0;
+  top: 7px;
+}
+
+.icon-box {
+  width: 55px;
+  height: 55px;
+
+  background: #eef3ff;
+  border-radius: 12px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  margin-bottom: 18px;
+}
+
+
+.icon-box svg {
+  font-size: 26px;
+  color: #2f5bea;
+}
+
+/* ================= TRANSFORM SECTION ================= */
+.ai-transform {
+  padding: 80px 20px;
+  background: #f7f9fc;
+}
+
+/* CONTAINER */
+.transform-container {
+  max-width: 1200px;
+  margin: auto;
+
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+
+  align-items: center;
+}
+
+/* LEFT */
+.transform-left h2 {
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+
+.transform-left p {
+  color: #555;
+  line-height: 1.6;
+  margin-bottom: 25px;
+}
+
+/* LIST */
+.transform-list .item {
+  margin-bottom: 15px;
+  font-size: 15px;
+  color: #333;
+}
+
+/* RIGHT IMAGE */
+.transform-right {
+  position: relative;
+}
+
+.transform-right img {
+  width: 100%;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+/* FLOATING CARD */
+.floating-card {
+  position: absolute;
+  bottom: -20px;
+  right: 20px;
+
+  background: #fff;
+  padding: 15px 20px;
+  border-radius: 12px;
+
+  display: flex;
+  gap: 12px;
+  align-items: center;
+
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+/* ICON */
+.fc-icon {
+  width: 40px;
+  height: 40px;
+  background: #eef3ff;
+  border-radius: 10px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* TEXT */
+.floating-card h4 {
+  font-size: 14px;
+  margin-bottom: 4px;
+}
+
+.floating-card p {
+  font-size: 12px;
+  color: #666;
+}
+/* CHECK ICON CIRCLE */
+.check-icon {
+  width: 28px;
+  height: 28px;
+
+  background: #e8f0ff;
+  border-radius: 50%;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  flex-shrink: 0;
+}
+
+/* FORCE ICON BLUE */
+.check-icon svg {
+  color: #2f5bea !important;  
+  stroke: #2f5bea !important; 
+  font-size: 16px;
+}
+
+
+
+
+
+
+
+
+
+/* ALIGN TEXT + ICON */
+.transform-list .item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  margin-bottom: 15px;
+  font-size: 15px;
+  color: #333;
+}
+
+
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .transform-container {
+    grid-template-columns: 1fr;
+  }
+
+  .floating-card {
+    position: static;
+    margin-top: 20px;
+  }
+}
+/* ===== RESPONSIVE ===== */
+@media (max-width: 900px) {
+  .ai-cards {
+    grid-template-columns: 1fr;
+    padding: 0 20px;
+  }
+}

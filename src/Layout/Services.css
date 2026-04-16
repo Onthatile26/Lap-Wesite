@@ -1,0 +1,114 @@
+.services {
+  width: 100%;
+  padding: 100px 0;
+  background: #f9fafc;
+}
+
+.services-container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 20px;
+  text-align: center;
+}
+
+.services-tag {
+  display: inline-block;
+  background: #eef2ff;
+  color: #2f5bea;
+  padding: 6px 16px;
+  border-radius: 20px;
+  margin-bottom: 15px;
+  font-size: 14px;
+}
+
+.services-container h2 {
+  font-size: 42px;
+  margin-bottom: 60px;
+  color: #111827;
+}
+
+.services-container h2 span {
+  color: #f97316;
+}
+
+/* GRID */
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+/* CARD */
+.card {
+  background: #fff;
+  padding: 30px;
+  border-radius: 16px;
+  text-align: left;
+
+  border: 1px solid #eee;
+  transition: 0.3s;
+}
+
+/* HOVER */
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.08);
+}
+
+/* TOP ROW */
+.card-top {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 15px;
+}
+
+/* ICON BOX */
+.icon-box {
+  width: 45px;
+  height: 45px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* BLUE STYLE */
+.icon-box.blue {
+  background: #eef2ff;
+}
+
+/* ICON */
+.icon-box svg {
+  font-size: 20px;
+  color: #2f5bea;
+}
+
+/* TITLE */
+.card h3 {
+  font-size: 18px;
+  color: #111827;
+}
+
+/* TEXT */
+.card p {
+  font-size: 14px;
+  color: #6b7280;
+  margin-bottom: 20px;
+  line-height: 1.6;
+}
+
+/* LINK */
+.card a {
+  color: #2f5bea;
+  font-size: 14px;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .services-grid {
+    grid-template-columns: 1fr;
+  }
+}

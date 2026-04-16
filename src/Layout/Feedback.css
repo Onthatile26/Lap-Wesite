@@ -1,0 +1,104 @@
+/* SECTION */
+.feedback {
+  width: 100%;
+  padding: 100px 0;
+  background: #f9fafc;
+}
+
+/* CONTAINER */
+.feedback-container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 20px;
+  text-align: center;
+}
+
+/* TAG */
+.feedback-tag {
+  display: inline-block;
+  background: #eef2ff;
+  color: #2f5bea;
+  padding: 6px 16px;
+  border-radius: 20px;
+  margin-bottom: 15px;
+  font-size: 14px;
+}
+
+/* TITLE */
+.feedback-container h2 {
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+.feedback-container h2 span {
+  color: #f97316;
+}
+
+/* SUBTEXT */
+.feedback-sub {
+  color: #6b7280;
+  margin-bottom: 50px;
+}
+
+/* GRID */
+.feedback-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+/* CARD */
+.feedback-card {
+  background: #fff;
+  padding: 30px;
+  border-radius: 20px;
+  text-align: left;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+  transition: 0.3s;
+}
+
+/* ACTIVE CARD (BLUE) */
+.feedback-card.active {
+  background: #2f5bea;
+  color: #fff;
+}
+
+/* STARS */
+.stars {
+  font-size: 18px;
+  margin-bottom: 15px;
+}
+
+/* TEXT */
+.feedback-card p {
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 25px;
+}
+
+/* CLIENT */
+.client h4 {
+  font-size: 16px;
+}
+
+.client span {
+  font-size: 13px;
+  color: #9ca3af;
+}
+
+/* ACTIVE CLIENT TEXT */
+.feedback-card.active .client span {
+  color: #dbeafe;
+}
+
+/* HOVER */
+.feedback-card:hover {
+  transform: translateY(-5px);
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .feedback-grid {
+    grid-template-columns: 1fr;
+  }
+}

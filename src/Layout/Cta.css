@@ -1,0 +1,68 @@
+/* SECTION */
+.cta {
+  width: 100%;
+  padding: 80px 0;
+  background: #f9fafc;
+
+  display: flex;
+  justify-content: center;
+}
+
+/* BOX */
+.cta-box {
+  width: 90%;
+  max-width: 1100px;
+
+  background: #dbe4f3;
+  border-radius: 16px;
+
+  text-align: center;
+  padding: 60px 20px;
+
+  position: relative;
+  overflow: hidden;
+}
+
+/* TITLE */
+.cta-box h2 {
+  font-size: 36px;
+  color: #111827;
+  margin-bottom: 15px;
+}
+
+/* TEXT */
+.cta-box p {
+  color: #6b7280;
+  font-size: 16px;
+  max-width: 600px;
+  margin: 0 auto 30px;
+  line-height: 1.6;
+}
+
+/* BUTTON */
+.cta-btn {
+  background: #2f5bea;
+  color: #fff;
+  border: none;
+  padding: 14px 28px;
+  font-size: 16px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* HOVER */
+.cta-btn:hover {
+  background: #1d45c4;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .cta-box h2 {
+    font-size: 26px;
+  }
+
+  .cta-box {
+    padding: 40px 15px;
+  }
+}
